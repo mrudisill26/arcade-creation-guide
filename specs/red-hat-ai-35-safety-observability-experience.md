@@ -6,7 +6,7 @@
 - **Supporting story:** [Red Hat AI 3.5 blog](https://www.redhat.com/en/blog/red-hat-ai-35-scaling-and-governing-ai-agents-production).
 - **Product references:** [model catalog](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/working_with_the_model_catalog/index), [EvalHub evaluation workflow](https://docs.redhat.com/ja/documentation/red_hat_openshift_ai_self-managed/3.5/html/evaluating_ai_systems/evalhub-use-the-dashboard-to-evaluate-your-system_evaluate), and [observability dashboards](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/managing_openshift_ai/managing-observability_managing-rhoai).
 - **Availability distinction:** The release says Red Hat AI 3.5 is generally available. Its supporting blog describes model catalog safety insights, EvalHub, and the central observability framework as generally available; it describes Models-as-a-Service token showback as **technology preview**. The [3.5 technology preview notes](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/release_notes/technology-preview-features_relnotes) also list the Evaluation Stack dashboard UI as a technology preview. EvalHub's service status does not make every UI feature generally available. Verify the installed product and enabled components before recording any of them.
-- **Live verification:** No Red Hat AI 3.5 environment, account, model, or approved screenshots were provided with this brief. The steps below are a proposed experience, not a claim that they have been captured.
+- **Live verification:** The user reports access to OpenShift AI 3.5. The specific dashboard, account permissions, model data, and metrics have not yet been inspected. The steps below remain a proposed experience until verified in that environment.
 
 ## Concept
 
@@ -18,30 +18,39 @@
 
 **Story:** You are preparing a model for use by multiple teams. First inspect its safety evidence. Then, after deployment, check serving health and utilization. The two phases make the release's safety and observability message tangible without trying to cover every feature it announces.
 
-**Recommended first format:** A guided, clickable tour using real Red Hat AI 3.5 screens or approved captures. Aim for roughly 2–3 minutes and 7–9 meaningful interactions. If a suitable live browser environment is available, turn the verified path into a recorded Arcade. A screenshot tour remains an option if live evaluation and serving infrastructure are unavailable; label captures as examples and retain the product's actual states.
+**Recommended first format:** A recorded, unpublished Arcade from the signed-in OpenShift AI 3.5 browser UI, if the safety and monitoring screens below contain usable data. Aim for roughly 2–3 minutes and 6–8 meaningful interactions. The release supplies the reason to care; the product UI supplies the actions and proof. If either chapter is unavailable in the live environment, narrow the story to the chapter that works or use approved example captures clearly labeled as such.
+
+## Check the sandbox before recording
+
+1. Open the **OpenShift AI dashboard**, then **Help → About**, and confirm its version is 3.5. Check the exact UI labels in this environment.
+2. Under **AI hub → Models Catalog**, find a validated model with populated **Safety and security insights**. Record its name and one risk category whose result can be explained accurately.
+3. Under **Observe & monitor → Dashboard → Models**, find a deployed model in a project this account can see, with recent, nonempty metrics. The monitoring stack must be enabled by an administrator for these charts to work.
+4. Ideally, use the same model in both chapters. If that is impossible, name the switch explicitly: the first model illustrates pre-deployment review, and the second illustrates a running service. Do not imply they are the same deployment.
+5. Check every capture for account names, tokens, private project data, and notifications. Pick a harmless sample workload and decide what viewers are allowed to see.
+
+If the dashboard has no safety data or no serving metrics, stop at the usable proof and revise the storyline before recording. Access to OpenShift AI 3.5 alone does not guarantee that each component is enabled or populated.
 
 ## Proposed walkthrough
 
 | Beat | Viewer action | Screen and visible payoff | Short on-screen guidance | Source / proof needed |
 | --- | --- | --- | --- | --- |
-| 1. Set the task | Choose **Review a model for a shared AI service**. | A simple scenario card names the model and the two decisions: trust before deployment; health after deployment. | “Before teams use this model, review its risk evidence and operational signals.” | Scenario copy; no invented product result. |
-| 2. Find a model | Open **AI hub → Models Catalog** and select a validated model that actually has safety data. | Model detail page, with the model name readable. | “Start with a model that has published evaluation results.” | [Catalog documentation](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/working_with_the_model_catalog/index); selected model in the recording environment. |
-| 3. Inspect safety evidence | Open **Safety and security insights** and inspect one risk category, such as prompt injection. | The actual score or evaluation result is visible, with enough context to interpret it. | “Check the risk results before making a deployment decision.” | [3.5 release notes](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/release_notes/new-features-and-enhancements_relnotes); verify the tab and data in the selected model. |
-| 4. Make a judgment | Choose **Need more evidence** or **Continue** in the tour. | A short explanation ties the choice to the evidence shown. A score alone is not presented as a deployment approval. | “Use the result to decide whether a targeted evaluation is needed.” | Approved interpretation of the specific benchmark and score. |
-| 5. Explore evaluation (optional, technology preview UI) | If the experience can include a clearly labeled preview feature, open **Develop & train → Evaluations** and inspect a completed, relevant EvalHub run. Otherwise, explain the need for a targeted evaluation using approved results and move on. | Benchmark name, run status, and results if shown. | “A targeted evaluation can test the risks that matter to your use case.” | [EvalHub dashboard procedure](https://docs.redhat.com/ja/documentation/red_hat_openshift_ai_self-managed/3.5/html/evaluating_ai_systems/evalhub-use-the-dashboard-to-evaluate-your-system_evaluate) and [preview status](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/release_notes/technology-preview-features_relnotes); a completed run with non-sensitive data. |
-| 6. Move to operations | Transition explicitly to **After deployment**. Open **Observe & monitor → Dashboard**, then **Models**. | A model deployment and its performance charts are visible. | “Once the model serves requests, monitor how it behaves.” | [Observability documentation](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/managing_openshift_ai/managing-observability_managing-rhoai); a deployment generating usable metrics. |
-| 7. Investigate a signal | Select the project and model, then inspect one metric such as request rate, latency, errors, or token throughput, whichever is available and legible. | The filter changes the view; the viewer sees a real, nonempty chart. | “Filter to this service and check the signal that answers your question.” | Matching model and project in the environment; metric definition from product documentation. |
-| 8. Close with a decision | Review a compact summary: **safety evidence checked**, **evaluation result reviewed**, **runtime signal found**. | Clear next step to product documentation or a trial. | “You now know what to verify before deployment and what to watch afterward.” | All preceding screens and links work. |
+| 1. Set the task | Start on the **Models Catalog** with an opening caption, then open the selected model. | The model name and detail page are readable. | “Before sharing a model, check its published risk evidence.” | [Catalog documentation](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/working_with_the_model_catalog/index); model present in the sandbox. |
+| 2. Find safety evidence | Open **Safety and security insights**. | Risk categories and actual results appear. | “Find the model's safety and security results.” | [3.5 release notes](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/release_notes/new-features-and-enhancements_relnotes); populated tab. |
+| 3. Interpret one result | Select or focus on one category, such as prompt injection, if the UI supports it. | The category, score, and benchmark context stay visible long enough to read. | “This result helps identify a risk to investigate before deployment.” | Product expert interpretation of the specific result; no claim that a score proves the model safe. |
+| 4. Change phase | Use a short **After deployment** transition, then open **Observe & monitor → Dashboard**. | The viewer knows that the story has moved from model selection to a running service. | “Now check how the deployed service behaves.” | A real deployed model with serving activity. |
+| 5. Find the service | Open **Models** and filter to the relevant project and deployment. | The selected model is identifiable and the charts are nonempty. | “Filter monitoring to this model.” | [Observability documentation](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed/3.5/html/managing_openshift_ai/managing-observability_managing-rhoai); account access and enabled monitoring. |
+| 6. Read an operational signal | Focus on one useful metric, such as latency or error rate, then show its actual value or trend. | Viewer sees the signal and what question it answers. | “Check whether requests are succeeding and responding as expected.” | Metric definition and approved interpretation of the displayed data. |
+| 7. End with the takeaway | End on the relevant result or a compact summary screen and link to the next step. | The viewer can name the two checks: risk evidence before deployment, performance after. | “Review risk before deployment. Watch service health afterward.” | Working link to relevant documentation or trial. |
 
-The viewer's choices in beats 4 and 7 should change what they inspect or learn. Avoid a sequence of clicks that simply advances marketing statements.
+Make the clicks serve the viewer's two questions. Avoid a sequence that merely advances marketing statements. Add an **optional EvalHub chapter** only if a relevant completed run exists and the technology preview dashboard UI can be labeled accurately; do not force a long evaluation job into the short core tour.
 
 ## What is needed to make it good
 
 | Need | What to obtain or verify | Why it matters |
 | --- | --- | --- |
 | Audience and placement | Confirm whether this is for prospective buyers, existing platform teams, sellers, or a launch page. | Sets the vocabulary, depth, and final call to action. |
-| Product access | Red Hat AI / OpenShift AI 3.5 environment with model catalog, EvalHub, and observability available to the recording account. | Determines whether the tour can show real product actions. |
-| Coherent example | One named model, project, completed safety evaluation, deployed endpoint, and recent serving activity, with permission to show them. | Makes the pre-deployment and post-deployment chapters feel like one story. |
+| Product access | OpenShift AI 3.5 dashboard with populated catalog safety insights and observability available to the recording account. | Determines whether the core tour can show real product actions. |
+| Coherent example | One named catalog model and one model deployment with recent serving activity, ideally the same model, with permission to show them. | Makes the pre-deployment and post-deployment chapters feel like one story. |
 | Capture assets | Product screenshots or recording at readable resolution; an approved scenario opener if needed. | Prevents tiny charts and generic filler screens. |
 | Interpretation | Product expert review of the chosen risk category, result, and runtime metric. | Keeps the experience from implying that a benchmark score guarantees safety or compliance. |
 | Availability labels | Mark any technology preview element as such, including the evaluation dashboard if shown. Keep MaaS token showback outside the core path unless specifically chosen and verified. | The release and product materials distinguish GA and preview capabilities. |
@@ -49,9 +58,9 @@ The viewer's choices in beats 4 and 7 should change what they inspect or learn. 
 
 ## Production route
 
-1. **Scout the environment.** Check the exact UI labels, model safety data, available evaluation runs, dashboard permissions, and nonempty metrics. Note every difference from this proposed path.
-2. **Lock the story.** Choose the model, one safety risk, one evaluation result, and one runtime question. Write the opener and the decision feedback around those actual values.
-3. **Build the shortest working version.** Capture or assemble the 8 beats above. Keep each interactive step to one meaningful action, show the result immediately, and trim waits and setup navigation.
+1. **Scout the environment.** Complete the sandbox checks above. Note every difference from this proposed path.
+2. **Lock the story.** Choose the catalog model, one safety risk, one deployment, and one runtime question. Write captions around the actual values shown.
+3. **Record the working version.** Start Arcade's browser recorder before the first product action, confirm it is recording, and capture the 7 beats above. Keep each interactive step to one meaningful action and show the result immediately.
 4. **Review as a viewer.** Replay every choice and transition. Check that the model identity stays consistent, text and charts are readable, claims match the source, and the final action works.
 5. **Handoff.** Provide the draft link, the selected sources, what was verified in the live product, any example-only screens, and any features omitted because access or data was unavailable.
 

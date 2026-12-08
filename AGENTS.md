@@ -1,7 +1,15 @@
-# Codex Arcade Intelligence
+# Arcade quick-start instructions
 
-Use this repository as the starting point for planning and creating interactive experiences. Match the workflow to the source material and the user's requested outcome. For a press release, use [the press release planning spec](specs/press-release-to-interactive-experience.md) to develop a reviewable concept and walkthrough before production.
+This file is the entry point for any AI assistant working in this repo. Read the user's request and source material, then choose the matching workflow below. The user's demo-specific requirements take precedence. Use the browser, recorder, editor, filesystem, or other capabilities available in the current harness.
 
-For a request to create a draft interactive Arcade from a learning path in a signed-in browser environment, follow [the Arcade creation skill](skills/create-interactive-demo/SKILL.md) and [the demo standards](standards/DEMO_STANDARDS.md). The single skill covers preparation, recording, editing, review, and handoff. It applies to any browser-based product or lab; use the environment, project, and source material named in the request.
+| Request | Workflow |
+| --- | --- |
+| Write, revise, or review Arcade callout steps | [Write callouts](skills/write-callouts/SKILL.md) |
+| Compare Arcade performance and identify patterns in top demos | [Analyze Arcade performance](skills/analyze-arcades/SKILL.md) |
+| Turn an existing video into an Arcade or storyboard | [Video to Arcade](skills/video-to-arcade/SKILL.md) |
+| Record a learning path or live browser workflow | [Create an interactive demo](skills/create-interactive-demo/SKILL.md) and [demo standards](standards/DEMO_STANDARDS.md) |
+| Plan from a press release | [Press release planning spec](specs/press-release-to-interactive-experience.md) |
 
-Follow the user's instructions for each demo. Keep demo-specific URLs, credentials, and account details out of this repository's reusable guidance.
+For each demo, use one experience-specific file based on [the template](specs/TEMPLATE.md). It is the source of truth for the audience, outcome, source references, step order, exact callout copy, visible evidence, interaction targets, production state, and handoff. Existing files in `specs/` are examples; do not treat their product details as defaults for a new demo.
+
+Match the deliverable to the request: copy or step script, storyboard, rendered media, or verified Arcade draft. Planning and writing can proceed without Arcade access. When the request includes a build, use the available tools to complete it; if a required tool or access is missing, finish the useful spec work and name the specific remaining action. Do not claim a recording, edit, or preview happened unless it was observed. Keep demo-specific URLs in the demo brief and keep credentials, tokens, and account details out of this repository.

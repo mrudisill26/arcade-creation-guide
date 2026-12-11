@@ -2,6 +2,8 @@
 
 Clone this repo, open it in any AI assistant or editor, and describe the Arcade help you want. The guidance is plain Markdown: [AGENTS.md](AGENTS.md) routes the request, `skills/` describes workflows, [demo standards](standards/DEMO_STANDARDS.md) define quality, and [the demo brief template](specs/TEMPLATE.md) holds the source of truth for one demo. The workflows do not require a particular AI model or harness.
 
+For a worked example, read [how an architecture repository became an interactive Arcade draft](architecture-repo-to-arcade.md).
+
 ## Pick a starting point
 
 | I want help with… | Read | Ask for |
@@ -9,6 +11,7 @@ Clone this repo, open it in any AI assistant or editor, and describe the Arcade 
 | Writing or improving callout steps for an existing demo | [Write callouts](skills/write-callouts/SKILL.md) | A step script with exact copy, placement, and evidence |
 | Learning from your best performing Arcades | [Analyze Arcade performance](skills/analyze-arcades/SKILL.md) | A ranked comparison of metrics and observed demo structure |
 | Turning a video into an interactive Arcade | [Video to Arcade](skills/video-to-arcade/SKILL.md) | A timestamped storyboard, or an edited and previewed draft |
+| Turning architecture slides or diagrams into an interactive Arcade | [Architecture to Arcade](skills/architecture-to-arcade/SKILL.md) | A visual inventory and guided, clickable story |
 | Recording a learning path or live browser workflow | [Create an interactive demo](skills/create-interactive-demo/SKILL.md) | A recording plan, or a recorded and previewed draft |
 | Planning an experience from a press release | [Press release planning spec](specs/press-release-to-interactive-experience.md) | A reviewable concept and walkthrough |
 
@@ -33,6 +36,10 @@ Give the assistant the repo and the source. Replace the bracketed parts. The ass
 **Live workflow to Arcade**
 
 > Read `AGENTS.md` and `skills/create-interactive-demo/SKILL.md`. Use [learning path or workflow] in [environment] to make [a recording plan / an unpublished Arcade draft]. The audience is [audience]; the outcome is [outcome]. Use `specs/TEMPLATE.md` for the brief and step script. Show [required result] and preview every interaction before handoff.
+
+**Architecture to Arcade**
+
+> Read `AGENTS.md` and `skills/architecture-to-arcade/SKILL.md`. Turn [deck, PDF, diagrams, or architecture article] into an [Arcade script / unpublished interactive draft] for [audience]. Include [all supplied visuals / named subset]. Guide the viewer from [starting question] through the components and decision points to [clear takeaway]. Give every included page a purpose, an interaction or useful pause, and exact callout copy. Preview every route before handoff.
 
 **Press release to concept**
 

@@ -7,6 +7,7 @@ This file is the entry point for any AI assistant working in this repo. Read the
 | Write, revise, or review Arcade callout steps | [Write callouts](skills/write-callouts/SKILL.md) |
 | Compare Arcade performance and identify patterns in top demos | [Analyze Arcade performance](skills/analyze-arcades/SKILL.md) |
 | Turn an existing video into an Arcade or storyboard | [Video to Arcade](skills/video-to-arcade/SKILL.md) |
+| Turn an architecture deck, PDF, diagrams, or repository article into an interactive Arcade | [Architecture to Arcade](skills/architecture-to-arcade/SKILL.md) |
 | Record a learning path or live browser workflow | [Create an interactive demo](skills/create-interactive-demo/SKILL.md) and [demo standards](standards/DEMO_STANDARDS.md) |
 | Plan from a press release | [Press release planning spec](specs/press-release-to-interactive-experience.md) |
 

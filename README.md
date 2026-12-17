@@ -4,6 +4,8 @@ Clone this repo, open it in any AI assistant or editor, and describe the Arcade 
 
 For a worked example, read [how an architecture repository became an interactive Arcade draft](architecture-repo-to-arcade.md).
 
+The [product messaging and brand guide](messaging/README.md) helps the assistant choose product names, positioning, and visual references automatically from the demo's subject.
+
 ## Pick a starting point
 
 | I want help with… | Read | Ask for |

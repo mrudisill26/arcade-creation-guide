@@ -9,6 +9,7 @@
 - **Audience:** [Who will view it?]
 - **Outcome:** After this demo, viewers can [recognize or do one concrete thing].
 - **Source material:** [Links, local files, lesson sections, or video timestamps. Include dates if relevant.]
+- **Product messaging (if applicable):** [Product or offering shown, version if relevant, and links to the messaging profile and any claim sources used.]
 - **Arcade draft or destination:** [Link or “not available yet”]
 - **Environment and assets:** [Only what production needs; no credentials or tokens.]
 - **Required wording or moments:** [What must be kept exactly?]

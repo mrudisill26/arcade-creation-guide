@@ -1,6 +1,13 @@
-# Product messaging and brand for Arcades
+# Writing and brand guide
 
-Use this guide before writing or reviewing titles, opening and closing screens, callouts, narration, calls to action, or branded assets. Start with what the viewer needs to do and what the demo can show.
+Start with what the viewer needs to do and what the demo can show. Apply the shared guidance to any product. Use a profile when it matches the product being demonstrated.
+
+## Apply the shared brand guidance
+
+- Use the full product name on first mention and a clear short form afterward. Match the labels shown on screen in click instructions. Preserve spelling and capitalization in commands, output, and quotes.
+- Open with the viewer’s task. Use each callout to explain an action or a result. If you include a final link, check that it takes the viewer somewhere relevant to the task.
+- Verify claims about versions, availability, support, and access against the documentation for the product shown. Record your sources in the demo brief.
+- Follow the product owner’s brand guidelines for logos and other visuals. For Red Hat demos, see [voice and tone](https://www.redhat.com/en/about/brand/standards/personality), [brand standards](https://www.redhat.com/en/about/brand/standards), and [product logos](https://www.redhat.com/en/about/brand/standards/product-logos).
 
 ## Choose a profile
 
@@ -17,10 +24,4 @@ Read the request, brief, and source material together. Use the specific offering
 
 Match specific names first. Red Hat OpenShift AI and Red Hat Enterprise Linux AI route to **AI** when the demo teaches their AI workflows. A walkthrough of deploying an application on OpenShift routes to **OpenShift**, even if a RHEL host appears in the environment. An automation controller job that applies a configuration and then verifies it on a RHEL host routes to **Cross-platform, Ansible, and RHEL** when both sides of the workflow are part of the story. Generic terms such as Linux, AI, Kubernetes, and CVE can describe a topic without identifying a Red Hat offering.
 
-## Apply the shared brand guidance
-
-- Use the [Red Hat brand voice and tone](https://www.redhat.com/en/about/brand/standards/personality) or the `official-brand-voice` skill when available. Use the [Red Hat brand standards](https://www.redhat.com/en/about/brand/standards) for visuals and the [product logo guidelines](https://www.redhat.com/en/about/brand/standards/product-logos) to select approved assets when the [demo standards](../standards/DEMO_STANDARDS.md#optional-presentation-elements) call for them.
-- Use the exact offering name on the first viewer-facing mention and a clear short form afterward. Match actual UI labels in action steps. Preserve spelling and capitalization in command names, output, and quotes.
-- Frame the opening around the viewer's task. Tie each callout to an action or observable result. Match the closing CTA to the goal and verify its destination.
-- Use the linked public product material for positioning and the applicable release documentation or approved brief for version, support, availability, and entitlement claims. Use the optional PMM skill for additional messaging context. Resolve source conflicts before including the affected claim. Keep internal positioning and seller terms out of customer-facing copy.
-- Record the profiles and product sources used in the demo brief. Treat the sample lines in each profile as examples and adapt them to what the demo shows.
+Record the profiles you used in the demo brief. Adapt the sample lines to the actions and results shown in your demo.

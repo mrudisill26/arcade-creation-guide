@@ -8,4 +8,4 @@
 
 **Arcade example.** “Run the job template and check which hosts changed.” Use this when the job output includes host-level results.
 
-**Sources.** [Red Hat Ansible Automation Platform](https://www.redhat.com/en/technologies/management/ansible) and the `pmm-messaging-ansible` skill when available.
+**Sources.** [Red Hat Ansible Automation Platform](https://www.redhat.com/en/technologies/management/ansible).

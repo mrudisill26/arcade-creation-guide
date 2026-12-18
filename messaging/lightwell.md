@@ -8,4 +8,4 @@
 
 **Arcade example.** “Check whether a signed fix is available for this dependency version.” Use this when the evidence shows the relevant dependency version and remediation lookup.
 
-**Sources.** [Lightwell offering details](https://www.redhat.com/en/lightwell), [Lightwell Network scope of coverage](https://access.redhat.com/support/policy/updates/lightwell), and the `pmm-messaging-lightwell` skill when available. Use the current offering page for audience-facing availability.
+**Sources.** [Lightwell offering details](https://www.redhat.com/en/lightwell), [Lightwell Network scope of coverage](https://access.redhat.com/support/policy/updates/lightwell). Use the current offering page for audience-facing availability.

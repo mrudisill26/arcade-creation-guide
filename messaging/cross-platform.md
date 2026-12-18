@@ -8,4 +8,4 @@
 
 **Arcade example.** “Apply the configuration in Ansible Automation Platform, then verify the service on the RHEL host.” Use this after the product names have been introduced and when the job and resulting host state are both visible.
 
-**Sources.** [Red Hat Ansible Automation Platform for cloud automation](https://www.redhat.com/en/technologies/management/ansible/cloud) for an example of product roles in a shared workflow, the relevant product profiles, and the `pmm-portfolio-gtm-framework` skill when available.
+**Sources.** [Red Hat Ansible Automation Platform for cloud automation](https://www.redhat.com/en/technologies/management/ansible/cloud) for an example of product roles in a shared workflow. Use the relevant product profiles for naming and claims.

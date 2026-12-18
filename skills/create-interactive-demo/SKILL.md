@@ -17,10 +17,10 @@ Use this workflow when the user provides a learning path or other browser-based 
 ## Record the real workflow
 
 1. Start Arcade's **Record Interactive Demo** recorder in a supported browser and verify that it is recording before creating or changing resources.
-2. Perform the lesson in the live browser environment using the controls available to the current AI harness or a human operator, so Arcade captures the actions. When the lesson uses a CLI, use a browser-based terminal if the environment provides one and it satisfies the lesson.
+2. Perform the lesson in the live browser environment while Arcade records the actions. When the lesson uses a CLI, use a browser-based terminal if the environment provides one and it satisfies the lesson.
 3. Capture the successful result before any cleanup. Stop the recorder and confirm the captured draft opens in Arcade's web editor.
 
-If the harness cannot operate the browser or Arcade editor, complete the brief and step script and provide a concrete handoff for a human operator. If a required action cannot be performed in the browser, record what can be shown and report the gap. Do not silently change resources outside the recording or present an unrecorded action as a captured step.
+If you lack browser or editor access, finish the brief and step script. Note what an editor needs to capture or build next. If a required action cannot be performed in the browser, record what can be shown and report the gap. Do not silently change resources outside the recording or present an unrecorded action as a captured step.
 
 ## Edit the captured draft
 

@@ -8,4 +8,4 @@
 
 **Arcade example.** “Check the active image version after the reboot.” Use this for a workflow that visibly confirms the version running on the host.
 
-**Sources.** [Red Hat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux) and the `pmm-messaging-rhel` skill when available.
+**Sources.** [Red Hat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux).

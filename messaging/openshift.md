@@ -8,4 +8,4 @@
 
 **Arcade example.** “Open the route to verify that the deployed app responds.” Use this when the next view shows the application response.
 
-**Sources.** [Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift), [Red Hat product catalog](https://www.redhat.com/en/products), and the `pmm-messaging-openshift` skill when available.
+**Sources.** [Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift), [Red Hat product catalog](https://www.redhat.com/en/products).

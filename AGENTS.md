@@ -1,6 +1,10 @@
-# Arcade quick-start instructions
+# Instructions for AI assistants
 
-This file is the entry point for any AI assistant working in this repo. Read the user's request and source material, then choose the matching workflow below. The user's demo-specific requirements take precedence. Use the browser, recorder, editor, filesystem, or other capabilities available in the current harness.
+Start with the user's request and source material. Open the matching Markdown workflow directly. Follow the user's requirements for the demo.
+
+1. Identify the source material, intended audience, outcome, and requested deliverable. For performance analysis, identify the workspace or supplied data and the goal of the comparison.
+2. Read the matching workflow below and follow its links. Use the [demo standards](standards/DEMO_STANDARDS.md) for any script or draft.
+3. Use the available tools for the requested work and record what you verified at handoff.
 
 | Request | Workflow |
 | --- | --- |
@@ -11,8 +15,8 @@ This file is the entry point for any AI assistant working in this repo. Read the
 | Record a learning path or live browser workflow | [Create an interactive demo](skills/create-interactive-demo/SKILL.md) and [demo standards](standards/DEMO_STANDARDS.md) |
 | Plan from a press release | [Press release planning spec](specs/press-release-to-interactive-experience.md) |
 
-Before drafting or reviewing Arcade copy or branded assets, use the [product messaging and brand guide](messaging/README.md). Identify the product from the request, source material, and workflow shown, then load the shared rules and the matching profile. Use the cross-platform profile when the viewer's outcome depends on multiple products working together. Use the shared rules alone when the product cannot be identified or has no profile.
+Before writing callouts or reviewing visuals, read the [writing and brand guide](messaging/README.md). Use a product profile when it applies. Use the cross-platform profile when the outcome depends on multiple products working together.
 
-For each demo, use one experience-specific file based on [the template](specs/TEMPLATE.md). It is the source of truth for the audience, outcome, source references, step order, exact callout copy, visible evidence, interaction targets, production state, and handoff. Existing files in `specs/` are examples; do not treat their product details as defaults for a new demo.
+For each new demo brief, use [the template](specs/TEMPLATE.md) in `specs/<demo-name>.md` when the request calls for a file. Keep the audience, outcome, source references, step order, exact callout copy, visible evidence, interaction targets, production state, and handoff together. Use the [practice walkthrough](examples/notification-settings.md) as a reference for the expected level of detail. Take product details from the current demo's source material.
 
-Match the deliverable to the request: copy or step script, storyboard, rendered media, or verified Arcade draft. Planning and writing can proceed without Arcade access. When the request includes a build, use the available tools to complete it; if a required tool or access is missing, finish the useful spec work and name the specific remaining action. Do not claim a recording, edit, or preview happened unless it was observed. Keep demo-specific URLs in the demo brief and keep credentials, tokens, and account details out of this repository.
+If you have the access needed for a requested build, create and preview the draft. If access is missing, finish the brief and identify the remaining production step. Report recordings, edits, and previews based on what you observed. Keep credentials and private project files out of the guide.

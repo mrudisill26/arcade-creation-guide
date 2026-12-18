@@ -29,7 +29,7 @@ For each useful moment, record the **source time**, **what the viewer should not
 3. Position the playhead on each decision or result. Use **Interactive Split** for a viewer-paced stop, then configure the callout or hotspot and its destination. Use a regular split to trim a wait or remove a repeated action. Keep the frame that proves the action completed.
 4. Adapt written callouts to the moment when viewers can see what they refer to. Preserve requested wording. If narration conflicts with visible evidence, flag the discrepancy and use supported wording in the draft.
 
-If the current AI harness cannot operate the editor, leave a complete timestamped script and edit instructions in the demo brief for a human operator. Mark unperformed edits and previews as pending.
+If you lack editor access, leave a timestamped script and edit instructions in the demo brief. Mark unperformed edits and previews as pending.
 
 **Example.** In a scan comparison, let the first command play, then pause with all 17 high findings visible. Give the viewer a chance to inspect one affected package. Play the hardened-image command and pause again on **0 high, 10 medium**. This gives “Same application, new outcome” a specific result the viewer can verify.
 

@@ -8,4 +8,4 @@
 
 **Arcade example.** “Send a test request to the model endpoint and inspect the response.” Use this when the request and response are visible.
 
-**Sources.** [Red Hat AI](https://www.redhat.com/en/products/ai), [Red Hat AI Inference](https://www.redhat.com/en/products/ai/inference), [Red Hat AI production portfolio overview](https://www.redhat.com/en/resources/manage-ai-in-production-overview), and the `pmm-messaging-rhai` skill when available.
+**Sources.** [Red Hat AI](https://www.redhat.com/en/products/ai), [Red Hat AI Inference](https://www.redhat.com/en/products/ai/inference), [Red Hat AI production portfolio overview](https://www.redhat.com/en/resources/manage-ai-in-production-overview).

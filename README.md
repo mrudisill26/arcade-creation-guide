@@ -4,13 +4,15 @@ Use this repo with your AI agent to plan or create Red Hat interactive experienc
 
 ## How to use it
 
-1. **Give your agent the repo.** Open it as a workspace or share the repo link if your agent can browse it. Start with [AGENTS.md](AGENTS.md). In a chat without repo access, attach that file, the relevant workflow, and the local files the workflow links to.
+This repo uses agent skills, which are step-by-step instructions stored in `SKILL.md` files. [AGENTS.md](AGENTS.md) tells your agent which skill or planning guide to read based on your request. Your agent can read the Markdown files directly, so you can use them without installing a plugin.
+
+1. **Give your agent the repo.** Open it as a workspace or share the repo link if your agent can browse it. In a chat without repo access, attach `AGENTS.md`, the relevant skill or planning guide from the table below, and any files it links to.
 2. **Share your source and goal.** Provide a lesson, video, screenshots, slides, or a walkthrough. Say who the demo is for, what they should be able to do afterward, and whether you want a plan, a script, or an Arcade draft.
 3. **Review the brief.** Ask your agent to use the [demo brief template](specs/TEMPLATE.md) and [demo standards](standards/DEMO_STANDARDS.md). For a recorded draft, the agent needs access to the browser workflow, recorder, and Arcade editor.
 
-> Read AGENTS.md and follow the workflow for my source. Use [source material] to make [a plan, script, or unpublished Arcade draft] for [audience]. By the end, viewers should be able to [one concrete outcome]. Use the demo brief template. Tell me what you verified and what still needs review.
+> Read `AGENTS.md`, then open and follow the skill or planning guide it points to. Use [source material] to make [a plan, script, or unpublished Arcade draft] for [audience]. By the end, viewers should be able to [one concrete outcome]. Use the demo brief template. Tell me what you verified and what still needs review.
 
-## Workflows
+## Skills and workflows
 
 | Start with | Workflow | What you get |
 | --- | --- | --- |

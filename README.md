@@ -1,12 +1,16 @@
-# Arcade creation guide
+# Red Hat interactive experience guide
 
-Write a demo script, plan a storyboard, or build an interactive demo in Arcade. The guide works on its own or as instructions for an AI assistant. It also includes a workflow for comparing demo performance.
+Use this repo with your AI agent to plan or create Red Hat interactive experiences. So far, it has mainly been used with Codex to turn source material into Arcade demos by recording browser workflows and editing the captured steps. You can also use it earlier in the process to choose what viewers should learn, write callouts, or plan a storyboard before recording.
 
-## Get started
+## How to use it
 
-1. **Start with an example.** Open a [published Arcade](examples/published-demos.md) to see what the viewer does and what result they see. Try the [practice walkthrough](examples/notification-settings.md) to turn source notes into a demo script.
-2. **Pick a workflow.** Use the table below to find the guide for your source or goal.
-3. **Start a brief.** Copy the [demo brief template](specs/TEMPLATE.md) when you’re planning a new demo. Keep the source, script, and review notes in that file as you work.
+1. **Give your agent the repo.** Open it as a workspace or share the repo link if your agent can browse it. Start with [AGENTS.md](AGENTS.md). In a chat without repo access, attach that file, the relevant workflow, and the local files the workflow links to.
+2. **Share your source and goal.** Provide a lesson, video, screenshots, slides, or a walkthrough. Say who the demo is for, what they should be able to do afterward, and whether you want a plan, a script, or an Arcade draft.
+3. **Review the brief.** Ask your agent to use the [demo brief template](specs/TEMPLATE.md) and [demo standards](standards/DEMO_STANDARDS.md). For a recorded draft, the agent needs access to the browser workflow, recorder, and Arcade editor.
+
+> Read AGENTS.md and follow the workflow for my source. Use [source material] to make [a plan, script, or unpublished Arcade draft] for [audience]. By the end, viewers should be able to [one concrete outcome]. Use the demo brief template. Tell me what you verified and what still needs review.
+
+## Workflows
 
 | Start with | Workflow | What you get |
 | --- | --- | --- |
@@ -17,16 +21,14 @@ Write a demo script, plan a storyboard, or build an interactive demo in Arcade. 
 | A press release | [Plan from an announcement](specs/press-release-to-interactive-experience.md) | A concept and walkthrough for review |
 | Metrics from existing demos | [Compare demo performance](skills/analyze-arcades/SKILL.md) | A comparison and ideas to test |
 
-Use the [demo standards](standards/DEMO_STANDARDS.md) to plan and review the steps, callouts, visuals, and product claims. Building a draft requires access to the source material, the Arcade editor, and any product or recorder needed for the workflow.
-
-## Use the guide with an AI assistant
-
-Open this repo in your assistant’s workspace, or give it the repo link if it can open links. In a chat without repo access, attach [AGENTS.md](AGENTS.md), the workflow you picked, and the local files it references. Then attach your source material and adapt this prompt.
-
-> Read AGENTS.md and follow the workflow for my source. Use [source material] to make [a script, storyboard, or unpublished Arcade draft] for [audience]. By the end, viewers should be able to [one concrete outcome]. Use the demo brief template. Tell me what you verified and what still needs review.
-
-For performance analysis, give the assistant the date range, the metric you care about, and access to your Arcade Insights data or a scoped export. The [analysis guide](skills/analyze-arcades/SKILL.md) explains how to pair metrics with a review of the actual demos.
+To try the planning workflow without an Arcade account, use the [practice walkthrough](examples/notification-settings.md). To compare published demos, give your agent the date range, the metric you care about, and access to your Arcade Insights data or a scoped export.
 
 ## Contribute
 
 See the [contribution guide](CONTRIBUTING.md) for how to improve a workflow or add a practice example.
+
+## Arcades made with this guide
+
+- [Analyze package coverage with Red Hat Lightwell Lens](https://www.redhat.com/en/interactive-demo/analyze-package-coverage-red-hat-lightwell-lens)
+
+See [Published Arcade demos](examples/published-demos.md) for the learner outcomes and what to look for in each example.

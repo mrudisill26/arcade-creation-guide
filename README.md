@@ -23,6 +23,10 @@ Use this repo with your AI agent to plan or create Red Hat interactive experienc
 
 To try the planning workflow without an Arcade account, use the [practice walkthrough](examples/notification-settings.md). To compare published demos, give your agent the date range, the metric you care about, and access to your Arcade Insights data or a scoped export.
 
+## Use a specific version
+
+Open the repo at a release tag and tell your agent which version to use. Keep your demo briefs in your own workspace or fork so you can choose when to update the guide. Check the [changelog](CHANGELOG.md) for changes to workflow paths, instructions, or the brief template before upgrading.
+
 ## Contribute
 
 See the [contribution guide](CONTRIBUTING.md) for how to improve a workflow or add a practice example.

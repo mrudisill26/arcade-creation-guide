@@ -18,6 +18,7 @@ set -- \
     .gitignore \
     README.md \
     AGENTS.md \
+    CHANGELOG.md \
     CONTRIBUTING.md \
     examples/notification-settings.md \
     examples/published-demos.md \

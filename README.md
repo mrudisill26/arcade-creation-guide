@@ -4,7 +4,7 @@ Write a demo script, plan a storyboard, or build an interactive demo in Arcade. 
 
 ## Get started
 
-1. **Try the example.** The [practice walkthrough](examples/notification-settings.md) turns three source notes into a demo script. You can do the exercise without an Arcade account.
+1. **Start with an example.** Open a [published Arcade](examples/published-demos.md) to see what the viewer does and what result they see. Try the [practice walkthrough](examples/notification-settings.md) to turn source notes into a demo script.
 2. **Pick a workflow.** Use the table below to find the guide for your source or goal.
 3. **Start a brief.** Copy the [demo brief template](specs/TEMPLATE.md) when you’re planning a new demo. Keep the source, script, and review notes in that file as you work.
 
@@ -17,7 +17,7 @@ Write a demo script, plan a storyboard, or build an interactive demo in Arcade. 
 | A press release | [Plan from an announcement](specs/press-release-to-interactive-experience.md) | A concept and walkthrough for review |
 | Metrics from existing demos | [Compare demo performance](skills/analyze-arcades/SKILL.md) | A comparison and ideas to test |
 
-Use the [demo standards](standards/DEMO_STANDARDS.md) to review a script or draft. Use the [writing and brand guide](messaging/README.md) for copy and visuals. Building a draft requires access to the source material, the Arcade editor, and any product or recorder needed for the workflow.
+Use the [demo standards](standards/DEMO_STANDARDS.md) to plan and review the steps, callouts, visuals, and product claims. Building a draft requires access to the source material, the Arcade editor, and any product or recorder needed for the workflow.
 
 ## Use the guide with an AI assistant
 

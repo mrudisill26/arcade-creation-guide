@@ -4,7 +4,7 @@
 
 ## Brief
 
-- **Status:** Planning / scripting / recording / editing / previewed
+- **Status:** Planning / scripting / recording / editing / previewed / published
 - **Requested deliverable:** Callout script / storyboard / rendered media / Arcade draft
 - **Audience:** [Who will view it?]
 - **Outcome:** After this demo, viewers can [recognize or do one concrete thing].
@@ -36,3 +36,8 @@ One row represents one viewer decision, action, or useful pause. Use exact learn
 - **Changes from source:** [Cuts, reconstruction, substitutions, discrepancies, or “none.”]
 - **Verification:** [What was checked in the source, live environment, or player; date if useful.]
 - **Handoff:** [Edit link, preview link, publication state, and remaining work.]
+
+## Published demo (optional)
+
+- **Public viewer link:** [Published Arcade or public page that hosts it. Fill in when available.]
+- **Visible result:** [The screen, status, or output that shows the viewer the outcome.]

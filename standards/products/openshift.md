@@ -4,7 +4,7 @@
 
 **Messaging.** Lead with the application or VM outcome on the hybrid cloud application platform. For developers, show the deployment path and how to reach the running application. For platform teams, show the resource, project, rollout, or VM state that verifies the task.
 
-**Claims and visuals.** Verify edition and version before describing bundled features, cloud-specific capabilities, or support. Show the relevant workload status or visible endpoint. Use the approved logo or technology icon for the offering shown and the actual console labels in callouts. See the [shared brand guidance](README.md#apply-the-shared-brand-guidance).
+**Claims and visuals.** Verify edition and version before describing bundled features, cloud-specific capabilities, or support. Show the relevant workload status or visible endpoint. Use the approved logo or technology icon for the offering shown and the actual console labels in callouts. See the [shared brand guidance](../DEMO_STANDARDS.md#writing-and-brand).
 
 **Arcade example.** “Open the route to verify that the deployed app responds.” Use this when the next view shows the application response.
 

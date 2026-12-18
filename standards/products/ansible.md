@@ -4,7 +4,7 @@
 
 **Messaging.** Lead with the operation the viewer can make repeatable. For automation authors, show the playbook, its inputs, or the reusable automation content. For operators, show the job template, target inventory, and result. In an Event-Driven Ansible workflow, show the event, the matching rule, and the action it triggered.
 
-**Claims and visuals.** Scope access controls, approvals, agentless operation, and integrations to the workflow and product version shown. Back any time savings with measured evidence. Use the approved offering asset for a branded screen and keep the upstream project's assets tied to upstream content. See the [shared brand guidance](README.md#apply-the-shared-brand-guidance).
+**Claims and visuals.** Scope access controls, approvals, agentless operation, and integrations to the workflow and product version shown. Back any time savings with measured evidence. Use the approved offering asset for a branded screen and keep the upstream project's assets tied to upstream content. See the [shared brand guidance](../DEMO_STANDARDS.md#writing-and-brand).
 
 **Arcade example.** “Run the job template and check which hosts changed.” Use this when the job output includes host-level results.
 

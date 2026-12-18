@@ -4,7 +4,7 @@
 
 **Messaging.** Lead with the AI task the viewer can complete, such as deploying a model, sending an inference request, or inspecting an evaluation. For AI engineers, show the model, serving configuration, and response or metric. For platform teams, show the deployment status, resource assignment, or control that the workflow actually exercises.
 
-**Claims and visuals.** Scope performance and cost to the model, hardware, configuration, and workload measured. Describe a guardrail by showing the rule and observed result. Use the approved logo for the demonstrated offering when an asset is needed. See the [shared brand guidance](README.md#apply-the-shared-brand-guidance).
+**Claims and visuals.** Scope performance and cost to the model, hardware, configuration, and workload measured. Describe a guardrail by showing the rule and observed result. Use the approved logo for the demonstrated offering when an asset is needed. See the [shared brand guidance](../DEMO_STANDARDS.md#writing-and-brand).
 
 **Arcade example.** “Send a test request to the model endpoint and inspect the response.” Use this when the request and response are visible.
 

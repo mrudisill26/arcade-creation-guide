@@ -20,13 +20,7 @@ set -- \
     AGENTS.md \
     CONTRIBUTING.md \
     examples/notification-settings.md \
-    messaging/README.md \
-    messaging/ai.md \
-    messaging/ansible.md \
-    messaging/cross-platform.md \
-    messaging/lightwell.md \
-    messaging/openshift.md \
-    messaging/rhel.md \
+    examples/published-demos.md \
     skills/analyze-arcades/SKILL.md \
     skills/architecture-to-arcade/SKILL.md \
     skills/create-interactive-demo/SKILL.md \
@@ -34,7 +28,13 @@ set -- \
     skills/write-callouts/SKILL.md \
     specs/TEMPLATE.md \
     specs/press-release-to-interactive-experience.md \
-    standards/DEMO_STANDARDS.md
+    standards/DEMO_STANDARDS.md \
+    standards/products/ai.md \
+    standards/products/ansible.md \
+    standards/products/cross-platform.md \
+    standards/products/lightwell.md \
+    standards/products/openshift.md \
+    standards/products/rhel.md
 
 for file do
     if [ ! -f "$repo_root/$file" ] || [ -L "$repo_root/$file" ]; then

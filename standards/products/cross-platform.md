@@ -4,7 +4,7 @@
 
 **Messaging.** Lead with one viewer outcome. Explain each product's role at the point where the workflow needs it. Show what crosses the handoff, such as a job targeting a host or a deployment consuming an artifact, and how the receiving side confirms the result. End with the outcome across the products. Use customer language for solution positioning and keep internal sales framework labels out of the Arcade.
 
-**Claims and visuals.** Describe the actual integration mechanism. Verify versions, configuration prerequisites, and support before making broader interoperability claims. Use the approved Red Hat parent-brand treatment or the appropriate technology icons for a multi-product screen. Follow official co-branding for partner marks. See the [shared brand guidance](README.md#apply-the-shared-brand-guidance).
+**Claims and visuals.** Describe the actual integration mechanism. Verify versions, configuration prerequisites, and support before making broader interoperability claims. Use the approved Red Hat parent-brand treatment or the appropriate technology icons for a multi-product screen. Follow official co-branding for partner marks. See the [shared brand guidance](../DEMO_STANDARDS.md#writing-and-brand).
 
 **Arcade example.** “Apply the configuration in Ansible Automation Platform, then verify the service on the RHEL host.” Use this after the product names have been introduced and when the job and resulting host state are both visible.
 
